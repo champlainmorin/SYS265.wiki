@@ -1,1 +1,5 @@
-Test
+In this lab, I worked on setting up and preparing my virtual machines for this semester. First order of business was getting the firwall sorted, which was easy enough. Just assigning the interfaces to the correct IP's and correct LAN or WAN interfaces.  
+
+I secondly setup my AD server, or Domain Controller, through the command "sconfig". This was done entirely in the PowerShell terminal, as a local administrator. I created the domain here, and also made a separate admin user for myself to use on the other domain computers.
+
+Then I set to work setting up the other computers on the network, like the workstation and management server, by adding them to the domain and then setting up DNS for them. I also gave management a way to access AD, so I could handle AD with the GUI even though AD was Windows Core. 
