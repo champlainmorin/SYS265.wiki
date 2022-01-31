@@ -1,0 +1,3 @@
+This was a fairly easy thing to set up, all it required was adding the DHCP Server Role to the Active Directory from Management's interface. From there, I added a new scope from 10.0.5.150 to 10.0.5.175, with the gateway being set to 10.0.5.2 and the DNS server being set to 10.0.5.5. All that was left at that point was to authorize AD, which I did by right-clicking on it and clicking Authorize. 
+
+Then I changed the IPv4 settings on the WKS01 computer to have the computer automatically obtain an IP address and the DNS server address.
