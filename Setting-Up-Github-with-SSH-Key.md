@@ -1,4 +1,4 @@
-# Setting up Github
+# Setting up Github (Linux)
 1) First, create an SSH key using the command "ssh-keygen" on Ubuntu. Then copy the public key to a desktop environment, like Windows. This can be done with scp.
 2) Go to account settings in Github and add the SSH key.
 3) Now create a repo for people to add to.
