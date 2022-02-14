@@ -16,4 +16,11 @@ Here is an example of what a YML can look like:
 
 The image is from https://docs.docker.com/samples/wordpress/ and is used for education purposes. 
 
+#Using Docker
+The run command is your best friend, and is how you actually start a container. This is how you use it: "docker run [FLAGS] [CONTAINER IMAGE] [PATH TO COMMAND FOR CONTAINER] [COMMAND FLAGS]". 
+If you want to run it detached, you can use the -d flag for run, and if you want to run it with port mapping to host interfaces, you can use the -P flag.
 
+# Setting Up Ubuntu over CentOS
+I started by installing the same utility as CentOS, that being Network-Manager. I ran the command "sudo apt install network-manager". From there I simply edited the settings of the network through the "nmtui" command, just like on CentOS.
+
+Adding a sudo user on Ubuntu is just like on CentOS, but instead of the wheel group, there is the adm and sudo groups that I added my user to. I did this with the "usermod -a -G [GROUPNAME] [USERNAME]" command. 
