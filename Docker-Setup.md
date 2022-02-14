@@ -16,7 +16,7 @@ Here is an example of what a YML can look like:
 
 The image is from https://docs.docker.com/samples/wordpress/ and is used for education purposes. 
 
-#Using Docker
+# Using Docker
 The run command is your best friend, and is how you actually start a container. This is how you use it: "docker run [FLAGS] [CONTAINER IMAGE] [PATH TO COMMAND FOR CONTAINER] [COMMAND FLAGS]". 
 If you want to run it detached, you can use the -d flag for run, and if you want to run it with port mapping to host interfaces, you can use the -P flag.
 
