@@ -13,6 +13,7 @@
 2) Follow up with the services, and go from there.
 Here is an example of what a YML can look like:
 <img width="368" alt="Capture" src="https://user-images.githubusercontent.com/71420491/153810655-804c58fb-342f-49d8-98d1-3d6bc3b56255.PNG">
+
 The image is from https://docs.docker.com/samples/wordpress/ and is used for education purposes. 
 
 
