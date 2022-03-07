@@ -20,20 +20,5 @@ To install an ansible module, I would start by being in my created ansible direc
 
 This installs the package to the roles folder. To make a playbook to then use this module is quite simple, with all that is being necessary is a .yml file with the proper configuration. Here is the example given for the webmin package:
 
-- name: webmin SYS265
-  hosts: webmin
-  become: true
-  vars:
-    install_utilities: false
-    firewall_enable: true
-  roles:
-  - semuadmin.webmin
-
-  tasks:
-  - name: add firewall rule
-    firewalld:
-      port: 10000/tcp
-      permanent: true
-      state: enabled
-
+<img width="151" alt="webminTest" src="https://user-images.githubusercontent.com/71420491/156963782-6d9cd380-2c7c-4e60-9035-0d4b98b92f49.PNG">
 
