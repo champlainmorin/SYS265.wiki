@@ -10,5 +10,4 @@ From there, I made it possible to get root access without prompting for a passwo
 
 `deployer              ALL=(ALL)                  NOPASSWD:ALL`
 
-I then created an RSA public/private key pair with the command `ssh-keygen -b 2048 -t rsa` on the controller, and then I copied the public key over from the controller to the other ansible devices via, `ssh-copy-id -i ~/.ssh/id_rsa.pub deployer@[DNSname]`.
-
+I then created an RSA public/private key pair with the command `ssh-keygen -b 2048 -t rsa` on the controller, and then I copied the public key over from the controller to the other ansible devices via, `ssh-copy-id -i ~/.ssh/id_rsa.pub deployer@[DNSname]`. I then disabled PasswordAuthentication on the client devices via editing `/etc/ssh/sshd_config` such that the line "PasswordAuthentication yes" was changed to no. I then restarted the ssh service with `sudo systemctl restart ssh`.
