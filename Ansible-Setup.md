@@ -22,3 +22,28 @@ This installs the package to the roles folder. To make a playbook to then use th
 
 <img width="151" alt="webminTest" src="https://user-images.githubusercontent.com/71420491/156963782-6d9cd380-2c7c-4e60-9035-0d4b98b92f49.PNG">
 
+One issue with this one in particular, was that I was installing on Rocky and not RedHat, so I had to manually change the settings in the package's yml file. This file was located at `~/ansible/roles/semuadmin.webmin/tasks/webmin.yml`, and there was a line that was in quotation marks that I changed from RedHat to Rocky. 
+
+Next up is Chocolatey, which allows ansible to install programs and such on a Windows environment. To prep the Windows environment, make sure that OpenSSH is installed, by running these commands in an elevated Powershell window:
+
+`Add-WindowsCapability -Online -Name OpenSSH.Server~~~~0.0.1.0`
+`Start-Service sshd`
+`Set-Service -Name sshd -StartupType 'Automatic'` 
+
+And then run these commands to make PS the default when SSH'ing in:
+
+`Set-ItemProperty "HKLM:\Software\Microsoft\Powershell\1\ShellIds" -Name ConsolePrompting -Value $true`
+`New-ItemProperty -Path HKLM:\SOFTWARE\OpenSSH -Name DefaultShell -Value "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" -PropertyType String -Force`
+
+Then all that's left is to configure flags in the inventory.txt file, like so:
+
+<img width="176" alt="ansibleInv" src="https://user-images.githubusercontent.com/71420491/156964213-96cc0f3a-a0a3-4321-b011-7155011e84c5.PNG">
+
+And finally create a yml playbook for installing packages, like this:
+
+<img width="269" alt="winChocAnsi" src="https://user-images.githubusercontent.com/71420491/156964272-13232169-09fe-4390-a2c5-eccc37e0bf57.PNG">
+
+
+
+
+
